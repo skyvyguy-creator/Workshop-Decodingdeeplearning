@@ -309,6 +309,6 @@ Citra dataset berlisensi *CC BY-NC-SA 4.0* dan digunakan untuk keperluan edukasi
 |---|---|
 | Penyelenggara | Aslabkom ITPLN |
 | Pemateri | Ir. Pristian Dwi Putra, ST., MT. |
-| Peserta | NAMA LENGKAP ([@USERNAME](https://github.com/USERNAME)) |
+| Peserta | SKYVERO HIDAYATULLAH PARDI ([@skyvyguy-creator](https://github.com/skyvyguy-creator)) |
 
 Kerangka materi praktikum berasal dari Workshop ASLABKOM 2026. Isian, hasil, dan catatan pada repositori ini merupakan pekerjaan peserta.
